@@ -6,7 +6,7 @@ Once you have a flow, you may attempt to classify it. You may want to use the cl
  
 Another option is using the wrappers the library contains. In order to do that, you must first call once `wrappers.InitializeWrappers` in order to initialize them. You should also call `wrappers.DestroyWrappers` in order to free them when the application is exiting. When they are initialized, you may call `wrappers.ClassifyFlow` with the flow. This gives the flow to each wrapper, and returns the first result. If no wrapper can identify it, the Unknown protocol is returned, as is the case above.
  
-More in-depth documentation about the API and the structure of the code is available at https://godoc.org/github.com/mushorg/go-dpi.
+More in-depth documentation about the API and the structure of the code is available at <https://godoc.org/github.com/mushorg/go-dpi>.
 Currently supported protocols are:
 * DNS
 * FTP
