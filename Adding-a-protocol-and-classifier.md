@@ -23,5 +23,5 @@ Once the classifier class is defined, following the appropriate interfaces, it s
  
 Because the libraries that are used by go-dpi have their own representations for the protocols they detect, there is the need for a mapping between these representations and the go-dpi representation.  
 These mappings can be found at `wrappers/LPI_wrapper.go` as `lpiCodeToProtocol` for libprotoident and at `wrappers/nDPI_wrapper.go` as `ndpiCodeToProtocol` for nDPI. In order to add a protocol, you need to simply add an entry in the map from the library protocol id to the go-dpi protocol. The protocol numbers can be found at:
-* https://github.com/ntop/nDPI/blob/dev/src/include/ndpi_protocol_ids.h for nDPI
-* https://github.com/wanduow/libprotoident/blob/master/lib/libprotoident.h for libprotoident in the `lpi_protocol_t` enumeration
+* <https://github.com/ntop/nDPI/blob/dev/src/include/ndpi_protocol_ids.h> for nDPI
+* <https://github.com/wanduow/libprotoident/blob/master/lib/libprotoident.h> for libprotoident in the `lpi_protocol_t` enumeration
