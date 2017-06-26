@@ -53,3 +53,5 @@ Number of packets identified: 43
 Protocols identified:
  map[HTTP:41 DNS:2]
 ```
+
+Running the example app is also possible by using the [[Docker image]].
