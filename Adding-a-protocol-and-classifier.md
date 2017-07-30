@@ -17,11 +17,11 @@ HeuristicClassify(*godpi.Flow) bool
 ```
  
 This method simply takes a pointer to a flow and returns whether the flow can be identified by the classifier.
-Once the classifier class is defined, following the appropriate interfaces, it should be added to the `classifierList` list in `classifiers/classifiers.go`. This way the library knows that it exists and will attempt to use it when a new flow comes.
+Once the classifier class is defined, following the appropriate interfaces, it should be added to the `classifierList` list in `NewClassifierModule` in the file `modules/classifiers/classifiers.go`. This way the library enables the classifier by default and you won't need to enable it explicitly by configuring the module.
  
 ### Adding a mapping from a wrapper to the protocol
  
 Because the libraries that are used by go-dpi have their own representations for the protocols they detect, there is the need for a mapping between these representations and the go-dpi representation.  
-These mappings can be found at `wrappers/LPI_wrapper.go` as `lpiCodeToProtocol` for libprotoident and at `wrappers/nDPI_wrapper.go` as `ndpiCodeToProtocol` for nDPI. In order to add a protocol, you need to simply add an entry in the map from the library protocol id to the go-dpi protocol. The protocol numbers can be found at:
+These mappings can be found at `modules/wrappers/LPI_wrapper.go` as `lpiCodeToProtocol` for libprotoident and at `modules/wrappers/nDPI_wrapper.go` as `ndpiCodeToProtocol` for nDPI. In order to add a protocol, you need to simply add an entry in the map from the library protocol id to the go-dpi protocol. The protocol numbers can be found at:
 * <https://github.com/ntop/nDPI/blob/dev/src/include/ndpi_protocol_ids.h> for nDPI
 * <https://github.com/wanduow/libprotoident/blob/master/lib/libprotoident.h> for libprotoident in the `lpi_protocol_t` enumeration
