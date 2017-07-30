@@ -10,3 +10,5 @@ These files provide simple and thin wrappers for each library, most of the logic
 Also, for each wrapper, there exists a mapping from the internal codes used by the wrapper to the protocol identifier used by go-dpi, in order to be able to return the protocol when a detection is made.  
 In order to get a new `WrapperModule` instance, you should call `godpi.NewWrapperModule`, which you may then configure and pass to `godpi.SetModules`.  
 You can configure the module instance by calling `module.ConfigureModule` with a `wrappers.WrapperModuleConfig` instance. The configuration instance allows you to select which wrappers will be used, and their order, by passing them in an array to the configuration. By default, both libprotoident and nDPI will be used, in that order. To get an instance of the wrappers to pass to the configuration, you may call `wrappers.NewLPIWrapper` and `wrappers.NewNDPIWrapper`, respectively.
+
+If you wish to add another module to the library, you should look at [[Adding a module]].
