@@ -1,8 +1,8 @@
-Adding a protocol is very simple: you only have to add it in the constants, in the `protocols.go` file, as a type `Protocol` which is a string. However, by itself, a protocol does nothing. In order to be able to detect it, you need to add a classifier for it, and/or a mapping between the wrappers and the go-dpi protocol identifier.
+Adding a protocol is very simple: you only have to add it in the constants, in the `types/protocols.go` file, as a type `Protocol` which is a string. However, by itself, a protocol does nothing. In order to be able to detect it, you need to add a classifier for it, and/or a mapping between the wrappers and the go-dpi protocol identifier.
  
 ### Adding a classifier for a new protocol
 
-All classifiers are placed in the `classifiers` subdirectory. Each one identifies only one protocol, though a protocol can have multiple classifiers. When a flow is being classified, all classifiers are ran, until one positively identifies the flow. Then, that classifier’s protocol is returned as the one detected.  
+All classifiers are placed in the `modules/classifiers` subdirectory. Each one identifies only one protocol, though a protocol can have multiple classifiers. When a flow is being classified, all classifiers are ran, until one positively identifies the flow. Then, that classifier’s protocol is returned as the one detected.  
 A classifier needs to implement the `GenericClassifier` interface. That means that it must have the following method:
 
 ```go
