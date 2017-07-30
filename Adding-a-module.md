@@ -7,10 +7,10 @@ ClassifyFlow(*types.Flow) types.ClassificationResult
 ClassifyFlowAll(*types.Flow) []types.ClassificationResult
 ```
 
-These have the following purposes:
+These have the following purposes:  
 `Initialize` performs any needed operations for the initialization of the module.  
 `Destroy` frees any resources used by the module.  
-`ClassifyFlow` attempts to classify a flow using the module. It returns a `types.ClassificationResult` instance, which contains the protocol that was guessed and the source of the classification.
+`ClassifyFlow` attempts to classify a flow using the module. It returns a `types.ClassificationResult` instance, which contains the protocol that was guessed and the source of the classification.  
 `ClassifyFlowAll` works similarly, but it may return multiple `types.ClassificationResult` instances. If a module has other submodules that return different results, all of them should be returned here.
 
 Besides these methods, a module can optionally have a configuration method (e.g. `module.ConfigureModule`). In that case, the module should also provide, if necessary, a `New` method which creates a new instance of the module with a default configuration.
