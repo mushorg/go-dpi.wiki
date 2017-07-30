@@ -27,31 +27,54 @@ Either way, the app will print, for each packet, the protocol detected by the li
 The execution of the app without any input should yield the following result by reading the default dump file:
 
 ```
-Packet 1: Identified as HTTP
-Wrappers could not identify
-Packet 2: Identified as HTTP
-Wrappers could not identify
-<-- snip -->
-Packet 13: Identified as DNS
-libprotoident says DNS
-Packet 14: Identified as HTTP
-Wrappers could not identify
-Packet 15: Identified as HTTP
-Wrappers could not identify
-Packet 16: Identified as HTTP
-Wrappers could not identify
-Packet 17: Identified as DNS
-nDPI says DNS
-Packet 18: Identified as HTTP
-libprotoident says HTTP
-<-- snip -->
-Packet 43: Identified as HTTP
-Wrappers could not identify
- 
+Packet #1: Could not identify (new flow)
+Packet #2: Could not identify
+Packet #3: Could not identify
+Packet #4: Detected protocol HTTP from source go-dpi
+Packet #5: Detected protocol HTTP from source go-dpi
+Packet #6: Detected protocol HTTP from source go-dpi
+Packet #7: Detected protocol HTTP from source go-dpi
+Packet #8: Detected protocol HTTP from source go-dpi
+Packet #9: Detected protocol HTTP from source go-dpi
+Packet #10: Detected protocol HTTP from source go-dpi
+Packet #11: Detected protocol HTTP from source go-dpi
+Packet #12: Detected protocol HTTP from source go-dpi
+Packet #13: Detected protocol DNS from source go-dpi (new flow)
+Packet #14: Detected protocol HTTP from source go-dpi
+Packet #15: Detected protocol HTTP from source go-dpi
+Packet #16: Detected protocol HTTP from source go-dpi
+Packet #17: Detected protocol DNS from source go-dpi
+Packet #18: Detected protocol HTTP from source go-dpi (new flow)
+Packet #19: Detected protocol HTTP from source go-dpi
+Packet #20: Detected protocol HTTP from source go-dpi
+Packet #21: Detected protocol HTTP from source go-dpi
+Packet #22: Detected protocol HTTP from source go-dpi
+Packet #23: Detected protocol HTTP from source go-dpi
+Packet #24: Detected protocol HTTP from source go-dpi
+Packet #25: Detected protocol HTTP from source go-dpi
+Packet #26: Detected protocol HTTP from source go-dpi
+Packet #27: Detected protocol HTTP from source go-dpi
+Packet #28: Detected protocol HTTP from source go-dpi
+Packet #29: Detected protocol HTTP from source go-dpi
+Packet #30: Detected protocol HTTP from source go-dpi
+Packet #31: Detected protocol HTTP from source go-dpi
+Packet #32: Detected protocol HTTP from source go-dpi
+Packet #33: Detected protocol HTTP from source go-dpi
+Packet #34: Detected protocol HTTP from source go-dpi
+Packet #35: Detected protocol HTTP from source go-dpi
+Packet #36: Detected protocol HTTP from source go-dpi
+Packet #37: Detected protocol HTTP from source go-dpi
+Packet #38: Detected protocol HTTP from source go-dpi
+Packet #39: Detected protocol HTTP from source go-dpi
+Packet #40: Detected protocol HTTP from source go-dpi
+Packet #41: Detected protocol HTTP from source go-dpi
+Packet #42: Detected protocol HTTP from source go-dpi
+Packet #43: Detected protocol HTTP from source go-dpi
+
 Number of packets: 43
-Number of packets identified: 43
+Number of packets identified: 40
 Protocols identified:
- map[HTTP:41 DNS:2]
+ map[HTTP:38 DNS:2]
 ```
 
 Running the example app is also possible by using the [[Docker image]].
