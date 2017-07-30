@@ -12,5 +12,6 @@ Welcome to the go-dpi wiki!
     1. [[Architecture]]
     2. [[Adding a protocol and classifier]]
     3. [[Adding a wrapper]]
-    4. [[Workflow diagrams]]
-    5. [[Contributing]]
+    4. [[Adding a module]]
+    5. [[Workflow diagrams]]
+    6. [[Contributing]]
