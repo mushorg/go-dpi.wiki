@@ -14,7 +14,7 @@ git clone --branch 2.0-stable https://github.com/ntop/nDPI/ /tmp/nDPI
 cd /tmp/nDPI && ./autogen.sh && ./configure && make && sudo make install && cd -
 ```
 
-*Please note: * If you don't install any of the two libraries above, you should let go-dpi know about it, or it won't be able to build and run successfully. By editing the file `modules/wrappers/wrappers_config.h`, you can disable the two libraries. Simply uncomment the appropriate lines (they are annotated inside the file) by removing the `//` in front of them in order to disable them.
+**Please note:** If you don't install any of the two libraries above, you should let go-dpi know about it, or it won't be able to build and run successfully. By editing the file `modules/wrappers/wrappers_config.h`, you can disable the two libraries. Simply uncomment the appropriate lines (they are annotated inside the file) by removing the `//` in front of them in order to disable them.
 
 You are now able to install the library! Glide is also installed in order to help with the management of the dependencies.
 
