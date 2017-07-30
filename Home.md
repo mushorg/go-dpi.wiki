@@ -5,8 +5,9 @@ Welcome to the go-dpi wiki!
 2. **Usage**
     1. [[Installation guide]]
     2. [[Usage]]
-    3. [[Example app]]
-    4. [[Docker image]]
+    3. [[Modules]]
+    4. [[Example app]]
+    5. [[Docker image]]
 3. **Development**
     1. [[Architecture]]
     2. [[Adding a protocol and classifier]]
