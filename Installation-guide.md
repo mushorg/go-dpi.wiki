@@ -3,6 +3,14 @@ go-dpi requires Go 1.7 or later, so you should install that first if you don’t
 ```shell
 sudo apt-get install golang-1.7-go
 ```
+
+`liblinear` is also needed for the machine learning module. To install it, use the following commands.
+
+```shell
+sudo apt-get install liblinear3 liblinear-dev
+```
+
+If the `liblinear3` package is not available on your machine, you can also use the earlier ones.
  
 Besides that, you can also install the libraries `nDPI` and `libprotoident` if you wish for go-dpi to use them. They may be installed with the following commands.
 
