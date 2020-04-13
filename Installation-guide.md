@@ -1,3 +1,15 @@
+# Dependencies
+## Arch Linux (AUR)
+
+[Download](https://golang.org/dl/) and install Go 1.7 or later.  
+Then install following dependencies from the AUR repository:
+
+```shell
+yaourt -S libtrace libflowmanager libprotoident
+```
+
+## Ubuntu/Debian
+
 go-dpi requires Go 1.7 or later, so you should install that first if you don’t have it.
 
 ```shell
@@ -23,6 +35,10 @@ cd /tmp/nDPI && ./autogen.sh && ./configure && make && sudo make install && cd -
 ```
 
 **Please note:** If you don't install any of the two libraries above, you should let go-dpi know about it, or it won't be able to build and run successfully. By editing the file `modules/wrappers/wrappers_config.h`, you can disable the two libraries. Simply uncomment the appropriate lines (they are annotated inside the file) by removing the `//` in front of them in order to disable them.
+
+# Compiling
+
+**Please note:** You might have to specify the header files before building: `CGO_CFLAGS="-I/usr/include/liblinear"`
 
 You are now able to install the library! Glide is also installed in order to help with the management of the dependencies.
 
