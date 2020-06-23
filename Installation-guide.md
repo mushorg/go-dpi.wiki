@@ -30,7 +30,7 @@ Besides that, you can also install the libraries `nDPI` and `libprotoident` if y
 echo "deb http://packages.wand.net.nz trusty main" | sudo tee -a /etc/apt/sources.list
 sudo apt-get update
 sudo apt-get -y --force-yes install git gcc autoconf automake libtool libpcap-dev libtrace4 libtrace4-dev libprotoident libprotoident-dev
-git clone --branch 2.0-stable https://github.com/ntop/nDPI/ /tmp/nDPI
+git clone --branch 3.2-stable https://github.com/ntop/nDPI/ /tmp/nDPI
 cd /tmp/nDPI && ./autogen.sh && ./configure && make && sudo make install && cd -
 ```
 
