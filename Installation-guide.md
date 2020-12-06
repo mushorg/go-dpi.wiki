@@ -23,7 +23,9 @@ sudo apt-get install liblinear3 liblinear-dev
 ```
 
 If the `liblinear3` package is not available on your distribution, you can also use the earlier ones.
- 
+
+## Optional
+
 Besides that, you can also install the libraries `nDPI` and `libprotoident` if you wish for go-dpi to use them. They may be installed with the following commands.
 
 ```shell
