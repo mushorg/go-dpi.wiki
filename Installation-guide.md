@@ -13,7 +13,7 @@ yaourt -S libtrace libflowmanager libprotoident liblinear
 go-dpi requires Go 1.7 or later, so you should install that first if you don’t have it.
 
 ```shell
-sudo apt-get install golang-1.7-go
+sudo apt-get install golang
 ```
 
 `liblinear` is also needed for the machine learning module. To install it, use the following commands.
