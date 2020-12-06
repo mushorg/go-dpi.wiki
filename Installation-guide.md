@@ -5,7 +5,7 @@
 Then install following dependencies from the AUR repository:
 
 ```shell
-yaourt -S libtrace libflowmanager libprotoident
+yaourt -S libtrace libflowmanager libprotoident liblinear
 ```
 
 ## Ubuntu/Debian
