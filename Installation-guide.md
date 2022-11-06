@@ -30,7 +30,11 @@ Current Ubuntu/Debian distributions might require `liblinear4`.
 Besides that, you can also install the libraries `nDPI` and `libprotoident` if you wish for go-dpi to use them. They may be installed with the following commands.
 
 ```shell
-echo "deb http://packages.wand.net.nz trusty main" | sudo tee -a /etc/apt/sources.list
+curl -1sLf 'https://dl.cloudsmith.io/public/wand/libwandio/cfg/setup/bash.deb.sh' | sudo -E bash
+curl -1sLf 'https://dl.cloudsmith.io/public/wand/libwandder/cfg/setup/bash.deb.sh' | sudo -E bash
+curl -1sLf 'https://dl.cloudsmith.io/public/wand/libtrace/cfg/setup/bash.deb.sh' | sudo -E bash
+curl -1sLf 'https://dl.cloudsmith.io/public/wand/libflowmanager/cfg/setup/bash.deb.sh' | sudo -E bash
+curl -1sLf 'https://dl.cloudsmith.io/public/wand/libprotoident/cfg/setup/bash.deb.sh' | sudo -E bash
 sudo apt-get update
 sudo apt-get -y --force-yes install git gcc autoconf automake libtool libpcap-dev libtrace4 libtrace4-dev libprotoident libprotoident-dev
 git clone --branch 3.2-stable https://github.com/ntop/nDPI/ /tmp/nDPI
