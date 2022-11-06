@@ -23,6 +23,7 @@ sudo apt-get install liblinear3 liblinear-dev
 ```
 
 If the `liblinear3` package is not available on your distribution, you can also use the earlier ones.
+Current Ubuntu/Debian distributions might require `liblinear4`.
 
 ## Optional
 
